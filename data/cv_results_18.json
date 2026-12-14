@@ -1,0 +1,14 @@
+{
+  "logistic_regression": {
+    "cv_f1_mean": 0.9338622459176052,
+    "cv_time_s": 22.115569254999855
+  },
+  "naive_bayes": {
+    "cv_f1_mean": 0.8971422486445342,
+    "cv_time_s": 2.8720915300000343
+  },
+  "random_forest": {
+    "cv_f1_mean": 0.9970164720953971,
+    "cv_time_s": 269.236202948
+  }
+}

@@ -1,0 +1,15 @@
+services:
+  pyspark:
+    image: jupyter/pyspark-notebook:latest
+    container_name: bigdata_pyspark
+    ports:
+      # 127.0.0.1 : Jupyter est sans token, il ne doit pas être accessible depuis le réseau
+      - "127.0.0.1:8888:8888"   # Jupyter
+      - "127.0.0.1:4040:4040"   # Spark UI
+    volumes:
+      - ./notebooks:/home/jovyan/work/notebooks
+      - ./data:/home/jovyan/work/data
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - PYTHONPATH=/usr/local/spark/python:/usr/local/spark/python/lib/py4j-0.10.9.7-src.zip
+    command: start-notebook.sh --NotebookApp.token=''

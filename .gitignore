@@ -1,0 +1,24 @@
+# Dataset (à télécharger) et fichiers générés par les notebooks
+data/*
+!data/README.md
+!data/*.json
+!data/*.csv
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Préparation personnelle de la soutenance (retirer ces lignes pour la publier)
+EXPLICATION.md
+presentation/SCRIPT_SOUTENANCE*.md
+
+# Anciennes versions du rapport
+/Rapport_DDoS_IoT_v2.pdf
+/*Rapport d'Analyse Comparative.pdf
+presentation/*
+
+# Fichiers système et temporaires
+.DS_Store
+Thumbs.db
+~$*

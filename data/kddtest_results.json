@@ -1,0 +1,309 @@
+{
+  "rows": [
+    {
+      "modele": "random_forest",
+      "variables": 41,
+      "accuracy_test_interne": 0.9968839884947267,
+      "accuracy": 0.7641057487579844,
+      "precision": 0.8308992642242683,
+      "recall": 0.7641057487579843,
+      "f1": 0.760407268968811,
+      "tn": 9442,
+      "fp": 269,
+      "fn": 5049,
+      "tp": 7784
+    },
+    {
+      "modele": "random_forest",
+      "variables": 18,
+      "accuracy_test_interne": 0.9972834771492489,
+      "accuracy": 0.7623314407381121,
+      "precision": 0.8285515329226021,
+      "recall": 0.7623314407381121,
+      "f1": 0.7586416883890226,
+      "tn": 9416,
+      "fp": 295,
+      "fn": 5063,
+      "tp": 7770
+    },
+    {
+      "modele": "logistic_regression",
+      "variables": 41,
+      "accuracy_test_interne": 0.9514621284755513,
+      "accuracy": 0.7322569198012775,
+      "precision": 0.7943313915275678,
+      "recall": 0.7322569198012775,
+      "f1": 0.728127624494386,
+      "tn": 9073,
+      "fp": 638,
+      "fn": 5398,
+      "tp": 7435
+    },
+    {
+      "modele": "logistic_regression",
+      "variables": 18,
+      "accuracy_test_interne": 0.9359220198146373,
+      "accuracy": 0.7241838183108588,
+      "precision": 0.7880877884191446,
+      "recall": 0.7241838183108588,
+      "f1": 0.719528729151661,
+      "tn": 9038,
+      "fp": 673,
+      "fn": 5545,
+      "tp": 7288
+    },
+    {
+      "modele": "naive_bayes",
+      "variables": 41,
+      "accuracy_test_interne": 0.8906599552572707,
+      "accuracy": 0.7574077359829666,
+      "precision": 0.8264185578820009,
+      "recall": 0.7574077359829666,
+      "f1": 0.7532586935994958,
+      "tn": 9421,
+      "fp": 290,
+      "fn": 5179,
+      "tp": 7654
+    },
+    {
+      "modele": "naive_bayes",
+      "variables": 18,
+      "accuracy_test_interne": 0.8970517737296261,
+      "accuracy": 0.7433019872249823,
+      "precision": 0.8206758280834301,
+      "recall": 0.7433019872249822,
+      "f1": 0.7376427271212969,
+      "tn": 9438,
+      "fp": 273,
+      "fn": 5514,
+      "tp": 7319
+    }
+  ],
+  "detail": {
+    "random_forest_41": {
+      "connues": [
+        9083,
+        6948
+      ],
+      "nouvelles": [
+        3750,
+        836
+      ],
+      "DoS": [
+        7460,
+        5824
+      ],
+      "Probe": [
+        2421,
+        1818
+      ],
+      "R2L": [
+        2885,
+        140
+      ],
+      "U2R": [
+        67,
+        2
+      ],
+      "DoS connues": [
+        5741,
+        5722
+      ],
+      "DoS nouvelles": [
+        1719,
+        102
+      ]
+    },
+    "random_forest_18": {
+      "connues": [
+        9083,
+        6895
+      ],
+      "nouvelles": [
+        3750,
+        875
+      ],
+      "DoS": [
+        7460,
+        5823
+      ],
+      "Probe": [
+        2421,
+        1800
+      ],
+      "R2L": [
+        2885,
+        143
+      ],
+      "U2R": [
+        67,
+        4
+      ],
+      "DoS connues": [
+        5741,
+        5668
+      ],
+      "DoS nouvelles": [
+        1719,
+        155
+      ]
+    },
+    "logistic_regression_41": {
+      "connues": [
+        9083,
+        6471
+      ],
+      "nouvelles": [
+        3750,
+        964
+      ],
+      "DoS": [
+        7460,
+        5791
+      ],
+      "Probe": [
+        2421,
+        1600
+      ],
+      "R2L": [
+        2885,
+        28
+      ],
+      "U2R": [
+        67,
+        16
+      ],
+      "DoS connues": [
+        5741,
+        5359
+      ],
+      "DoS nouvelles": [
+        1719,
+        432
+      ]
+    },
+    "logistic_regression_18": {
+      "connues": [
+        9083,
+        6555
+      ],
+      "nouvelles": [
+        3750,
+        733
+      ],
+      "DoS": [
+        7460,
+        5531
+      ],
+      "Probe": [
+        2421,
+        1487
+      ],
+      "R2L": [
+        2885,
+        263
+      ],
+      "U2R": [
+        67,
+        7
+      ],
+      "DoS connues": [
+        5741,
+        5233
+      ],
+      "DoS nouvelles": [
+        1719,
+        298
+      ]
+    },
+    "naive_bayes_41": {
+      "connues": [
+        9083,
+        5687
+      ],
+      "nouvelles": [
+        3750,
+        1967
+      ],
+      "DoS": [
+        7460,
+        5358
+      ],
+      "Probe": [
+        2421,
+        2146
+      ],
+      "R2L": [
+        2885,
+        150
+      ],
+      "U2R": [
+        67,
+        0
+      ],
+      "DoS connues": [
+        5741,
+        4700
+      ],
+      "DoS nouvelles": [
+        1719,
+        658
+      ]
+    },
+    "naive_bayes_18": {
+      "connues": [
+        9083,
+        5750
+      ],
+      "nouvelles": [
+        3750,
+        1569
+      ],
+      "DoS": [
+        7460,
+        5332
+      ],
+      "Probe": [
+        2421,
+        1929
+      ],
+      "R2L": [
+        2885,
+        58
+      ],
+      "U2R": [
+        67,
+        0
+      ],
+      "DoS connues": [
+        5741,
+        4756
+      ],
+      "DoS nouvelles": [
+        1719,
+        576
+      ]
+    }
+  },
+  "new_types": [
+    "apache2",
+    "httptunnel",
+    "mailbomb",
+    "mscan",
+    "named",
+    "processtable",
+    "ps",
+    "saint",
+    "sendmail",
+    "snmpgetattack",
+    "snmpguess",
+    "sqlattack",
+    "udpstorm",
+    "worm",
+    "xlock",
+    "xsnoop",
+    "xterm"
+  ],
+  "n_new": 3750,
+  "total": 22544
+}

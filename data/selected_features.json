@@ -1,0 +1,42 @@
+{
+  "indices": [
+    1,
+    2,
+    8,
+    19,
+    20,
+    22,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    35,
+    38,
+    39,
+    40
+  ],
+  "names": [
+    "src_bytes",
+    "dst_bytes",
+    "logged_in",
+    "count",
+    "srv_count",
+    "srv_serror_rate",
+    "same_srv_rate",
+    "diff_srv_rate",
+    "dst_host_count",
+    "dst_host_srv_count",
+    "dst_host_same_srv_rate",
+    "dst_host_diff_srv_rate",
+    "dst_host_same_src_port_rate",
+    "dst_host_srv_diff_host_rate",
+    "dst_host_srv_serror_rate",
+    "protocol_type_idx",
+    "service_idx",
+    "flag_idx"
+  ]
+}
